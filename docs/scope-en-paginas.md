@@ -40,3 +40,11 @@ Footer: links naar juridische teksten, contact, taalwissel, bedrijfsgegevens met
 - Staat er op een pagina een prijs, dan staat de verlengprijs er zichtbaar bij.
 - Noem nooit "gratis" of "tot X% korting" zonder dat het uit een promo in de feed komt.
 - Teksten over regels per extensie (bv. .be of .eu) komen enkel op de site nadat ze zijn nagekeken tegen de registerregels (zie open punten in de app).
+
+## Aanvullingen (ronde 2, 2026-12-06)
+
+- Assortiment: 18 extensies (.be, .eu, .nl, .com, .net, .org, .ai, .vlaanderen, .brussels, .gent, .fr, .de, .uk, .io, .app, .dev, .co, .tech). De prijzenpagina toont wat de feed levert, dus ook als de lijst verandert.
+- Kennisbank: een artikel over .app en .dev (HTTPS verplicht) en een over .ai (hogere prijs en verlenging). Prijzen enkel via componenten uit de feed.
+- Inschrijven voor nieuws en acties: een formulier in de footer en op de home, met dubbele bevestiging, rechtstreeks naar Listmonk (zie `techniek-en-deploy.md`). Het formulier vraagt enkel een e-mailadres en een vakje voor toestemming.
+- De pagina "Wat is er nieuw" van de app is niet voor de site. Het maandelijkse overzicht gaat via Listmonk.
+- Prijzen op de site zijn altijd de standaardprijzen. Klantspecifieke prijzen bestaan alleen in de app.

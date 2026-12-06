@@ -48,3 +48,14 @@ Terugdraaien: een vorige commit opnieuw uitrollen. De workflow kan ook handmatig
 
 - `docs/beheer.md` (te schrijven bij de eerste oplevering): hoe een pagina toevoegen of wijzigen, hoe een vertaling toevoegen, hoe een build handmatig starten, wat te doen als de feed uitvalt, hoe dependencies bijgewerkt worden (Dependabot met wekelijkse pull requests).
 - Een nieuwe Astro-hoofdversie wordt pas na test op een voorbeeld-omgeving doorgevoerd.
+
+## Inschrijfformulier (Listmonk)
+
+- Het formulier is een gewoon HTML-formulier dat naar het openbare inschrijfeindpunt van Listmonk post (`POST` naar het publieke inschrijfformulier van Listmonk), met dubbele bevestiging (bevestigingsmail van Listmonk). Er komt geen eigen serverlogica op de site.
+- Listmonk draait op de Utility VM achter Traefik. De publieke inschrijfpagina is het enige deel dat extern bereikbaar hoeft te zijn voor de site. De API en het beheer blijven afgeschermd.
+- Voorzie een spamverweer (honeypot-veld, en als het nodig blijkt een kaartloze captcha).
+- De juiste lijst en het afzenderadres worden vastgelegd bij het opzetten van Listmonk (zie het appproject, blok 8).
+
+## Uitrol
+
+- Voorkeur: Combell autogit (tweede remote `combell`, map `www`, `.autogit.yml`), waarbij een GitHub Action het gebouwde resultaat pusht. Anders SFTP. De branch `plan-en-checklist` gaat nooit naar de server.

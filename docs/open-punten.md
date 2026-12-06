@@ -18,3 +18,8 @@ Bijgewerkt op 2026-12-03. Vink af en noteer de uitkomst zodra iets beslist is.
 - [ ] Teksten over registerregels per extensie pas schrijven nadat de regels bij Realtime Register bevestigd zijn.
 - [ ] Beheerhandleiding `docs/beheer.md` bij de eerste oplevering.
 - [ ] App-kant: CORS op de feed en de `repository_dispatch`-melding naar GitHub (staat in de app-briefing).
+
+## Toegevoegd op 2026-12-06
+- [ ] Listmonk: publieke inschrijfpagina bereikbaar maken voor de site, lijst en afzenderadres kiezen (app, blok 8).
+- [ ] Combell: autogit of SFTP voor de uitrol van de statische site.
+- [ ] Welke van de 18 extensies Realtime Register aanbiedt (de prijzenpagina volgt de feed).
