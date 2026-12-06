@@ -2,7 +2,7 @@
 
 Dit is de publieke marketingsite van de domeinverkoopdienst. De site is statisch, gebouwd met Astro. Alle bestel-, klant- en betaalfunctionaliteit zit in de aparte app (zie het project `domeinverkoop-app`). Deze site toont enkel informatie en stuurt bezoekers door naar de app.
 
-Lees eerst `docs/scope-en-paginas.md` en `docs/feed-integratie.md`.
+Plan, ontwerp en checklist staan op de branch `plan-en-checklist` (lees ze met `git show plan-en-checklist:<pad>`). Lees eerst `CHECKLIST.md`, `OVERDRACHT.md`, `docs/scope-en-paginas.md` en `docs/feed-integratie.md` daar.
 
 ## Beslissingen
 
@@ -42,10 +42,18 @@ De zoekbalk op de site is een gewoon formulier met `GET` naar `https://mijn.merk
 - Elke nieuwe pagina bestaat in beide talen, of krijgt een expliciete nota dat de vertaling volgt.
 - Toon van de teksten: helder, direct, commercieel zonder overdrijving, geen jargon zonder uitleg. Doelgroep: particulieren en kleine bedrijven.
 
-## Documenten
+## Werkwijze met git
 
+- `main` bevat enkel code (en dit bestand en de beheerhandleiding `docs/beheer.md`). Plan en ontwerp staan op `plan-en-checklist`. Die branch is nooit de bron van een pull request en gaat nooit naar de server.
+- Feature-branches vanaf `main`, met een duidelijke Engelse naam en prefix (`feature/`, `fix/`, `docs/`). Nooit vanaf `plan-en-checklist`.
+- Werk een stap per keer af. Na elke stap: werk `CHECKLIST.md` bij en commit op `plan-en-checklist`, meld de status, zeg welke stap volgt, en schrijf `OVERDRACHT.md` bij.
+- Commits: auteur en committer `Bram Dispa <68431491+Startrail82@users.noreply.github.com>`, met de trailers `Co-Authored-By` en `Claude-Session`.
+
+## Documenten (op de branch `plan-en-checklist`)
+
+- `CHECKLIST.md`, `OVERDRACHT.md`, `blokken/` - stappen en voortgang
 - `docs/scope-en-paginas.md` - paginastructuur en inhoud
 - `docs/feed-integratie.md` - hoe de site de feed uit de app gebruikt
-- `docs/techniek-en-deploy.md` - projectopzet, build en uitrol
-- `docs/huisstijl-en-juridisch.md` - huisstijl, links naar juridische teksten, SEO
+- `docs/techniek-en-deploy.md` - projectopzet, build, uitrol, inschrijfformulier
+- `docs/huisstijl-en-juridisch.md` - huisstijl, juridische links, SEO
 - `docs/open-punten.md` - wat nog beslist of bevestigd moet worden
