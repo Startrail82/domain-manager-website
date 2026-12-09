@@ -1,7 +1,12 @@
-# Alles naar https://www.domeinloket.be (canoniek). Dit geldt ook voor domeinloket.com en de kale domeinen.
+# Canoniek adres: https://www.domeinloket.be
+# Kale domeinen (domeinloket.be, domeinloket.com, ...) gaan naar de www-hostnaam.
 RewriteEngine On
-RewriteCond %{HTTP_HOST} !^www\.domeinloket\.be$ [NC,OR]
+RewriteCond %{HTTP_HOST} !^www\.domeinloket\.be$ [NC]
+RewriteRule ^(.*)$ https://www.domeinloket.be/$1 [R=301,L]
+
+# http gaat naar https (ook achter een proxy die X-Forwarded-Proto meegeeft)
 RewriteCond %{HTTPS} !=on
+RewriteCond %{HTTP:X-Forwarded-Proto} !https [NC]
 RewriteRule ^(.*)$ https://www.domeinloket.be/$1 [R=301,L]
 
 # Veiligheidskoppen

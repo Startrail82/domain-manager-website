@@ -12,6 +12,6 @@ const c = t(lang).contact;
     <p class="lead">{c.lead}</p>
     <p>{c.p}</p>
     <p><a href={`mailto:${company.email}`}>{company.email}</a></p>
-    <p class="hint">{c.enterprise}: {company.enterpriseNumber}</p>
+    <p class="hint">{c.enterprise}: {company.enterpriseNumber}<br />{c.vat}: {company.vatNumber}</p>
   </div>
 </Base>
