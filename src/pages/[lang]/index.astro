@@ -4,60 +4,55 @@ import { t, path, languages, type Lang } from '../../i18n/ui';
 export function getStaticPaths() { return languages.map((lang) => ({ params: { lang } })); }
 const lang = Astro.params.lang as Lang;
 const h = t(lang).home;
+const exts = ['.be', '.com', '.eu', '.nl'];
 ---
 <Base lang={lang} title={h.title} description={h.description}>
-  <section class="hero">
-    <div class="wrap">
-      <div>
-        <span class="badge">{h.badge}</span>
-        <h1>{h.h1}</h1>
-        <p class="lead">{h.lead}</p>
+  <div class="wrap view">
+    <div class="stack" style="gap:32px">
+      <div class="hero">
+        <svg class="hero-art" viewBox="0 0 40 40" aria-hidden="true">
+          <path d="M20 3 34.7 11.5v17L20 37 5.3 28.5v-17z" fill="#2457D6" stroke="#2457D6" stroke-width="2" stroke-linejoin="round"/>
+          <path d="M20 11.5 27.4 15.8v8.4L20 28.5 12.6 24.2v-8.4z" fill="#fff"/>
+          <circle cx="20" cy="20" r="3.4" fill="#14B37D"/>
+        </svg>
+        <span class="eyebrow">{h.eyebrow}</span>
+        <h1 set:html={h.h1} />
+        <p>{h.lead}</p>
         <form class="search" role="search" onsubmit="return false">
           <label class="skip" for="q">{h.searchLabel}</label>
-          <input id="q" type="text" disabled placeholder={h.searchPlaceholder} aria-describedby="q-hint" />
-          <button class="btn" type="button" disabled>{h.searchButton}</button>
+          <input class="input" id="q" type="text" disabled placeholder={h.searchPlaceholder} aria-describedby="q-hint" />
+          <button class="btn btn-accent" type="button" disabled>{h.searchButton}</button>
         </form>
-        <p class="hint" id="q-hint">{h.searchSoon} <a href={path(lang, 'faq')}>{h.faqLink}</a></p>
+        <p class="hint" id="q-hint" style="margin:0"><span class="pill warn">{h.badge}</span> {h.searchSoon} <a href={path(lang, 'faq')}>{h.faqLink}</a></p>
       </div>
-      <svg class="hero-art" viewBox="0 0 40 40" aria-hidden="true">
-        <path d="M20 3 34.7 11.5v17L20 37 5.3 28.5v-17z" fill="#2457D6" stroke="#2457D6" stroke-width="2" stroke-linejoin="round"/>
-        <path d="M20 11.5 27.4 15.8v8.4L20 28.5 12.6 24.2v-8.4z" fill="#fff"/>
-        <circle cx="20" cy="20" r="3.4" fill="#14B37D"/>
-      </svg>
-    </div>
-  </section>
 
-  <section class="section">
-    <div class="wrap">
-      <div class="section-head"><h2>{h.howH}</h2><p>{h.howP}</p></div>
-      <div class="cards">
-        {h.cards.map((c, i) => (
-          <div class="card">
-            <div class={`icon ${i === 1 ? 'g' : ''}`} aria-hidden="true">{i + 1}</div>
+      <div class="grid g3">
+        {h.cards.map((c) => (
+          <div class="card stack" style="gap:6px">
             <h3>{c.t}</h3>
             <p>{c.p}</p>
-            <span class="soon">{h.soon}</span>
           </div>
         ))}
       </div>
-    </div>
-  </section>
 
-  <section class="section alt">
-    <div class="wrap">
-      <div class="section-head"><h2>{h.whyH}</h2><p>{h.whyP}</p></div>
-      <ul class="promise">
-        {h.promise.map((p) => <li>{p}</li>)}
-      </ul>
-    </div>
-  </section>
+      <div class="stack">
+        <h2>{h.whyH}</h2>
+        <p class="lead" style="margin:0">{h.whyP}</p>
+        <div class="card"><ul class="promise">{h.promise.map((p) => <li>{p}</li>)}</ul></div>
+      </div>
 
-  <section class="section">
-    <div class="wrap">
+      <div class="stack">
+        <h2>{h.extH}</h2>
+        <div class="grid g4">
+          {exts.map((e) => <div class="card stat"><b>{e}</b><span>{h.extPrice}</span></div>)}
+        </div>
+        <p class="hint">{h.extNote}</p>
+      </div>
+
       <div class="cta">
         <div><h2>{h.ctaH}</h2><p>{h.ctaP}</p></div>
-        <a class="btn" href={path(lang, 'faq')}>{h.ctaBtn}</a>
+        <a class="btn btn-accent" href={path(lang, 'faq')}>{h.ctaBtn}</a>
       </div>
     </div>
-  </section>
+  </div>
 </Base>
