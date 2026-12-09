@@ -4,6 +4,7 @@ import '@fontsource-variable/source-sans-3';
 import '../styles/global.css';
 import { t, path, languages, type Lang } from '../i18n/ui';
 import { company, brand } from '../data/company';
+import Logo from '../components/Logo.astro';
 
 interface Props { lang: Lang; title: string; description: string; slug?: string; }
 const { lang, title, description, slug = '' } = Astro.props;
@@ -43,7 +44,7 @@ const items = [
     <header class="top">
       <div class="wrap">
         <a class="brand" href={path(lang)}>
-          <svg width="32" height="32" viewBox="0 0 40 40" aria-hidden="true"><path d="M20 3 34.7 11.5v17L20 37 5.3 28.5v-17z" fill="#2457D6" stroke="#2457D6" stroke-width="2" stroke-linejoin="round"/><path d="M20 11.5 27.4 15.8v8.4L20 28.5 12.6 24.2v-8.4z" fill="#fff"/><circle cx="20" cy="20" r="3.4" fill="#14B37D"/></svg>
+          <Logo size={34} id="hdr" />
           <span>{brand.nameParts[0]}<span class="dot">{brand.nameParts[1]}</span></span>
         </a>
         <nav class="tabs" aria-label="Hoofdmenu">

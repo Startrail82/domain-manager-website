@@ -1,0 +1,13 @@
+---
+// Voorlopig embleem: voorstel 8, zeshoek van twee linten. Elke instantie krijgt eigen gradient-id's.
+interface Props { size?: number; id: string; class?: string; }
+const { size = 34, id, class: cls } = Astro.props;
+---
+<svg class={cls} width={size} height={size} viewBox="0 0 40 40" aria-hidden="true">
+  <defs>
+    <linearGradient id={`${id}-b`} x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#4F9BFF"/><stop offset="1" stop-color="#1A3F9E"/></linearGradient>
+    <linearGradient id={`${id}-g`} x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#46D6A0"/><stop offset="1" stop-color="#0B9466"/></linearGradient>
+  </defs>
+  <g transform="translate(-.8 0)"><path d="M20 3 5.3 11.5v17L20 37v-8l-7.7-4.5v-9L20 11z" fill={`url(#${id}-b)`}/></g>
+  <g transform="translate(.8 0)"><path d="M20 3 34.7 11.5v17L20 37v-8l7.7-4.5v-9L20 11z" fill={`url(#${id}-g)`}/></g>
+</svg>
