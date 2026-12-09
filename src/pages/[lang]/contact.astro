@@ -9,11 +9,8 @@ const c = t(lang).contact;
 <Base lang={lang} title={c.title} description={c.description} slug="contact">
   <div class="wrap page">
     <h1>{c.h1}</h1>
-    <p>{c.intro}</p>
-    <dl>
-      <dt>{c.name}</dt><dd>{company.name}</dd>
-      <dt>{c.address}</dt><dd>{company.street}, {company.postalCity}, {company.country}</dd>
-      <dt>{c.enterprise}</dt><dd>{company.enterpriseNumber}</dd>
-    </dl>
+    <p class="lead">{c.lead}</p>
+    <p>{c.p}</p>
+    <p class="hint">{c.enterprise}: {company.enterpriseNumber}</p>
   </div>
 </Base>
