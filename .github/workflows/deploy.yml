@@ -4,13 +4,6 @@ on:
   push:
     branches: [main]
   workflow_dispatch:
-    inputs:
-      environment:
-        description: 'Omgeving (staging of production)'
-        required: true
-        default: staging
-        type: choice
-        options: [staging, production]
 
 jobs:
   build:
@@ -34,8 +27,8 @@ jobs:
   deploy:
     needs: build
     runs-on: ubuntu-latest
-    # Push op main rolt uit naar staging. Productie enkel met de hand (met goedkeuring via de GitHub Environment).
-    environment: ${{ github.event_name == 'workflow_dispatch' && inputs.environment || 'staging' }}
+    # Er is enkel een productie-omgeving (geen staging voor de website).
+    environment: production
     steps:
       - uses: actions/download-artifact@v4
         with:

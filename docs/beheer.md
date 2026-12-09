@@ -22,9 +22,9 @@ npm run dev
 
 ## Uitrollen
 
-Push of merge op `main` bouwt de site en rolt uit naar staging. Productie start je met de hand: in GitHub bij Actions, "Build en uitrol", Run workflow, omgeving `production`.
+Er is enkel een productie-omgeving. Een merge op `main` bouwt de site en rolt meteen uit. Je kan de uitrol ook met de hand starten: in GitHub bij Actions, "Build en uitrol", Run workflow.
 
-In elke GitHub Environment (`staging`, `production`) zijn nodig:
+In de GitHub Environment `production` zijn nodig:
 
 - Variabelen: `SITE_URL` (met `https://`, zonder slash op het einde), `DEPLOY_HOST`, `DEPLOY_USER`, `DEPLOY_WEB_PATH` (map van de webroot, relatief aan de homemap)
 - Geheimen: `DEPLOY_SSH_KEY`, `DEPLOY_KNOWN_HOSTS`
