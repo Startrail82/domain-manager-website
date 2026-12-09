@@ -1,5 +1,6 @@
 ---
 import Base from '../../layouts/Base.astro';
+import Logo from '../../components/Logo.astro';
 import { t, path, languages, type Lang } from '../../i18n/ui';
 export function getStaticPaths() { return languages.map((lang) => ({ params: { lang } })); }
 const lang = Astro.params.lang as Lang;
@@ -10,11 +11,7 @@ const exts = ['.be', '.com', '.eu', '.nl'];
   <div class="wrap view">
     <div class="stack" style="gap:32px">
       <div class="hero">
-        <svg class="hero-art" viewBox="0 0 40 40" aria-hidden="true">
-          <path d="M20 3 34.7 11.5v17L20 37 5.3 28.5v-17z" fill="#2457D6" stroke="#2457D6" stroke-width="2" stroke-linejoin="round"/>
-          <path d="M20 11.5 27.4 15.8v8.4L20 28.5 12.6 24.2v-8.4z" fill="#fff"/>
-          <circle cx="20" cy="20" r="3.4" fill="#14B37D"/>
-        </svg>
+        <Logo class="hero-art" size={260} id="hero" />
         <span class="eyebrow">{h.eyebrow}</span>
         <h1 set:html={h.h1} />
         <p>{h.lead}</p>
