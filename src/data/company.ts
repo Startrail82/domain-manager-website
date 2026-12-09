@@ -1,6 +1,7 @@
 // Bedrijfsgegevens van de verkopende partij. Een plaats, zodat footer, over-ons en contact gelijk blijven.
 export const company = {
   name: 'Blue Light One CommV',
+  tradeName: 'Domeinloket',
   street: 'Weverstraat 100A',
   postalCity: '2531 Boechout',
   country: 'Belgie',

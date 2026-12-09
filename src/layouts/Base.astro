@@ -1,4 +1,6 @@
 ---
+import '@fontsource-variable/bricolage-grotesque';
+import '@fontsource-variable/source-sans-3';
 import '../styles/global.css';
 import { t, path, languages, type Lang } from '../i18n/ui';
 import { company, brand } from '../data/company';
@@ -11,6 +13,7 @@ const canonical = new URL(path(lang, slug), Astro.site);
 const current = Astro.url.pathname;
 const items = [
   { slug: '', label: ui.nav.home },
+  { slug: 'faq', label: ui.nav.faq },
   { slug: 'over-ons', label: ui.nav.about },
   { slug: 'contact', label: ui.nav.contact },
 ];
@@ -26,6 +29,7 @@ const items = [
     <link rel="canonical" href={canonical} />
     {languages.map((l) => <link rel="alternate" hreflang={l} href={new URL(path(l, slug), Astro.site)} />)}
     <link rel="alternate" hreflang="x-default" href={new URL(path('nl', slug), Astro.site)} />
+    <slot name="head" />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <link rel="sitemap" href="/sitemap-index.xml" />
     <meta property="og:title" content={title} />
@@ -51,12 +55,12 @@ const items = [
     <main id="main"><slot /></main>
     <footer class="site-footer">
       <div class="wrap">
-        <div>
-          <p><strong>{company.name}</strong></p>
-          <p>{company.street}, {company.postalCity}</p>
-          <p>{ui.footer.enterprise} {company.enterpriseNumber}</p>
+        <div class="links">
+          {items.map((i) => <a href={path(lang, i.slug)}>{i.label}</a>)}
         </div>
-        <p>&copy; {new Date().getFullYear()} {company.name}. {ui.footer.rights}</p>
+        <p class="small">
+          &copy; {new Date().getFullYear()} {brand.name} {ui.footer.tradeName} {company.name}, {ui.footer.enterprise} {company.enterpriseNumber}, {company.street}, {company.postalCity}, {company.country}. {ui.footer.rights}
+        </p>
       </div>
     </footer>
   </body>

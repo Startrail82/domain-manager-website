@@ -26,7 +26,7 @@ Er is enkel een productie-omgeving. Een merge op `main` bouwt de site en rolt me
 
 In de GitHub Environment `production` zijn nodig:
 
-- Variabelen: `SITE_URL` (met `https://`, zonder slash op het einde), `DEPLOY_HOST`, `DEPLOY_USER`, `DEPLOY_WEB_PATH` (map van de webroot, relatief aan de homemap)
+- Variabelen: `SITE_URL` (`https://www.domeinloket.be`, met `https://`, zonder slash op het einde), `DEPLOY_HOST`, `DEPLOY_USER`, `DEPLOY_WEB_PATH` (map van de webroot, relatief aan de homemap)
 - Geheimen: `DEPLOY_SSH_KEY`, `DEPLOY_KNOWN_HOSTS`
 
 Na de upload test de workflow of `/nl/`, `/en/` en `/nl/contact/` antwoorden met 200.
@@ -40,3 +40,7 @@ Start de workflow opnieuw op een eerdere commit, of zet die commit terug via een
 - Domeinzoeker en bestellen: doorverwijzen naar de app zodra die live is.
 - Prijzen uit de feed van de app (komt in een latere stap).
 - Juridische links (voorwaarden, privacy, cookies) naar de app.
+
+## Domeinen en redirects
+
+De canonieke site is `https://www.domeinloket.be`. `public/.htaccess` stuurt alle andere hostnamen (domeinloket.be zonder www, domeinloket.com) en http door naar die adressen. Dat werkt enkel als in Combell elk van deze domeinen naar dezelfde webroot (`subsites/domeinloket.be`) wijst, en als `www.domeinloket.be` als hostnaam bij die site staat.
