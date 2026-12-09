@@ -16,7 +16,7 @@ export const ui = {
       searchPlaceholder: 'bijvoorbeeld jouwnaam.be',
       searchButton: 'Zoeken',
       searchSoon: 'Zoeken en registreren is nog niet open. Kom binnenkort terug.',
-      faqLink: 'Lees hoe we aan prijzen denken',
+      faqLink: 'Lees hoe we over prijzen denken',
       whyH: 'Wat we anders doen',
       whyP: 'Veel aanbieders lokken je met een prijs die er na het eerste jaar niets meer van overhoudt. Wij doen dat niet.',
       promise: [
@@ -52,7 +52,7 @@ export const ui = {
         { q: 'Zit ik vast aan een langere looptijd om een lage prijs te krijgen?', a: ['Nee. We koppelen geen lage startprijs aan een verplichte langere looptijd. Je registreert voor de periode die je zelf kiest.'] },
         { q: 'Hoe zit het met promoties?', a: ['Als we een actie doen, is ze duidelijk, tijdelijk en eerlijk: je ziet wat ze inhoudt en wat je daarna betaalt. Geen vergezochte kortingen.'] },
         { q: 'Wanneer kan ik een domeinnaam registreren?', a: ['Binnenkort. Zoeken en registreren zijn nog niet open. Deze site toont alvast hoe we de dienst opzetten.'] },
-        { q: 'Wie zit er achter Domeinloket?', a: ['Domeinloket is een handelsnaam van Blue Light One CommV, een Belgische onderneming. De gegevens staan onderaan elke pagina.'] },
+        { q: 'Wie zit er achter Domeinloket?', a: ['Een paar gezellige nerds die al jaren in het vak zitten en vonden dat het eerlijker kan. Domeinloket is een handelsnaam van Blue Light One CommV, een Belgische onderneming. De gegevens staan onderaan elke pagina.', 'Hoe kunnen we eerlijke prijzen aanbieden? We hebben geen dure kantoren en dus lage overheadkosten, en we automatiseren zoveel mogelijk. Wat we daardoor besparen, houden we niet voor onszelf: het zit in je prijs.'] },
       ],
     },
     about: {
@@ -124,7 +124,7 @@ export const ui = {
         { q: 'Am I locked into a longer term to get a low price?', a: ['No. We do not tie a low starting price to a compulsory longer term. You register for the period you choose yourself.'] },
         { q: 'What about promotions?', a: ['If we run a promotion, it is clear, temporary and honest: you see what it involves and what you pay afterwards. No far-fetched discounts.'] },
         { q: 'When can I register a domain name?', a: ['Soon. Searching and registering are not open yet. This site already shows how we set up the service.'] },
-        { q: 'Who is behind Domeinloket?', a: ['Domeinloket is a trade name of Blue Light One CommV, a Belgian company. The details are at the bottom of every page.'] },
+        { q: 'Who is behind Domeinloket?', a: ['A few friendly nerds who have been in the trade for years and felt it could be done more honestly. Domeinloket is a trade name of Blue Light One CommV, a Belgian company. The details are at the bottom of every page.', 'How can we offer honest prices? We have no expensive offices and therefore low overhead, and we automate as much as possible. What we save this way, we do not keep for ourselves: it is in your price.'] },
       ],
     },
     about: {
