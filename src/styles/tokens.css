@@ -1,0 +1,20 @@
+/* Huisstijl-tokens. Werktitel Domeinloket, definitieve merknaam volgt.
+   Zelfde waarden als de app; wijzig je ze, wijzig ze dan in beide repos. */
+:root {
+  --bg: #fafcff;
+  --surface: #ffffff;
+  --ink: #12284b;
+  --muted: #566683;
+  --line: #dce6f5;
+  --blue: #2457d6;
+  --blue-deep: #173c99;
+  --blue-tint: #e8f0ff;
+  --green: #14b37d;
+  --green-deep: #0a7f57;
+  --green-tint: #dff7ec;
+  --warn: #b45309;
+  --warn-tint: #fdf0dc;
+  --radius: 12px;
+  --font-body: 'Segoe UI', system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif;
+  --font-display: var(--font-body);
+}

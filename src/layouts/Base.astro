@@ -1,0 +1,63 @@
+---
+import '../styles/global.css';
+import { t, path, languages, type Lang } from '../i18n/ui';
+import { company, brand } from '../data/company';
+
+interface Props { lang: Lang; title: string; description: string; slug?: string; }
+const { lang, title, description, slug = '' } = Astro.props;
+const ui = t(lang);
+const other: Lang = lang === 'nl' ? 'en' : 'nl';
+const canonical = new URL(path(lang, slug), Astro.site);
+const current = Astro.url.pathname;
+const items = [
+  { slug: '', label: ui.nav.home },
+  { slug: 'over-ons', label: ui.nav.about },
+  { slug: 'contact', label: ui.nav.contact },
+];
+// Slugs verschillen niet per taal, zodat hreflang eenvoudig blijft.
+---
+<!doctype html>
+<html lang={lang}>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{title} | {brand.name}</title>
+    <meta name="description" content={description} />
+    <link rel="canonical" href={canonical} />
+    {languages.map((l) => <link rel="alternate" hreflang={l} href={new URL(path(l, slug), Astro.site)} />)}
+    <link rel="alternate" hreflang="x-default" href={new URL(path('nl', slug), Astro.site)} />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="sitemap" href="/sitemap-index.xml" />
+    <meta property="og:title" content={title} />
+    <meta property="og:description" content={description} />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content={canonical} />
+    <meta name="theme-color" content="#2457d6" />
+  </head>
+  <body>
+    <a class="skip" href="#main">{ui.skip}</a>
+    <header class="site-header">
+      <div class="wrap">
+        <a class="brand" href={path(lang)}>
+          <svg width="32" height="32" viewBox="0 0 40 40" aria-hidden="true"><path d="M20 3 34.7 11.5v17L20 37 5.3 28.5v-17z" fill="#2457D6" stroke="#2457D6" stroke-width="2" stroke-linejoin="round"/><path d="M20 11.5 27.4 15.8v8.4L20 28.5 12.6 24.2v-8.4z" fill="#fff"/><circle cx="20" cy="20" r="3.4" fill="#14B37D"/></svg>
+          <span>{brand.nameParts[0]}<span>{brand.nameParts[1]}</span></span>
+        </a>
+        <nav aria-label="Hoofdmenu">
+          {items.map((i) => <a href={path(lang, i.slug)} aria-current={current === path(lang, i.slug) ? 'page' : undefined}>{i.label}</a>)}
+          <a class="lang" href={path(other, slug)} hreflang={other} lang={other}>{other.toUpperCase()}</a>
+        </nav>
+      </div>
+    </header>
+    <main id="main"><slot /></main>
+    <footer class="site-footer">
+      <div class="wrap">
+        <div>
+          <p><strong>{company.name}</strong></p>
+          <p>{company.street}, {company.postalCity}</p>
+          <p>{ui.footer.enterprise} {company.enterpriseNumber}</p>
+        </div>
+        <p>&copy; {new Date().getFullYear()} {company.name}. {ui.footer.rights}</p>
+      </div>
+    </footer>
+  </body>
+</html>

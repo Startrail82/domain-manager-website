@@ -1,0 +1,42 @@
+# Beheer van de website
+
+Korte handleiding. Ze groeit mee met de site.
+
+## Wat is dit
+
+Een statische Astro-site (nl en en). Er draait niets op de server behalve bestanden. Zoeken en registreren van domeinnamen komt later via de app; tot dan toont de home "Binnenkort beschikbaar".
+
+## Lokaal bekijken
+
+```
+npm install
+npm run dev
+```
+
+## Een pagina of tekst aanpassen
+
+- Interface-teksten staan in `src/i18n/ui.ts`, per taal. Pas altijd beide talen aan.
+- Pagina's staan in `src/pages/[lang]/`. Een nieuwe pagina krijgt een nl- en en-versie via dezelfde `[lang]`-map.
+- Bedrijfsgegevens en merknaam staan op een plaats: `src/data/company.ts`.
+- Kleuren en lettertypes staan in `src/styles/tokens.css`.
+
+## Uitrollen
+
+Push of merge op `main` bouwt de site en rolt uit naar staging. Productie start je met de hand: in GitHub bij Actions, "Build en uitrol", Run workflow, omgeving `production`.
+
+In elke GitHub Environment (`staging`, `production`) zijn nodig:
+
+- Variabelen: `SITE_URL` (met `https://`, zonder slash op het einde), `DEPLOY_HOST`, `DEPLOY_USER`, `DEPLOY_WEB_PATH` (map van de webroot, relatief aan de homemap)
+- Geheimen: `DEPLOY_SSH_KEY`, `DEPLOY_KNOWN_HOSTS`
+
+Na de upload test de workflow of `/nl/`, `/en/` en `/nl/contact/` antwoorden met 200.
+
+## Terugdraaien
+
+Start de workflow opnieuw op een eerdere commit, of zet die commit terug via een pull request.
+
+## Nog te doen
+
+- Domeinzoeker en bestellen: doorverwijzen naar de app zodra die live is.
+- Prijzen uit de feed van de app (komt in een latere stap).
+- Juridische links (voorwaarden, privacy, cookies) naar de app.
