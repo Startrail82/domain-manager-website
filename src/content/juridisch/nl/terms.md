@@ -1,7 +1,5 @@
 # Algemene voorwaarden
 
-**Concept, nog niet nagekeken door een jurist.**
-
 ## 1. Wie zijn wij
 Deze diensten worden aangeboden door Blue Light One CommV, Weverstraat 100A, 2531 Boechout, ondernemingsnummer BE 0756.980.971 ("wij"). Contact: domeinloket@domeinloket.be.
 

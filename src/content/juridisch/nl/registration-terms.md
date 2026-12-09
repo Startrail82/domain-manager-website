@@ -1,7 +1,5 @@
 # Bijzondere voorwaarden domeinregistratie
 
-**Concept, nog niet nagekeken door een jurist.**
-
 ## 1. Toepassing
 Deze voorwaarden gelden naast de algemene voorwaarden voor elke registratie, verlenging en overdracht van een domeinnaam.
 

@@ -1,7 +1,5 @@
 # Cookiebeleid
 
-**Concept, nog niet nagekeken door een jurist.**
-
 ## Welke cookies gebruiken wij
 Deze app gebruikt enkel noodzakelijke cookies:
 - Een sessiecookie, om je ingelogd te houden en je winkelwagen te bewaren.

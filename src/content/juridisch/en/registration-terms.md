@@ -1,7 +1,5 @@
 # Special terms for domain registration
 
-**Draft, not yet reviewed by a lawyer.**
-
 ## 1. Application
 These terms apply alongside the general terms to every registration, renewal and transfer of a domain name.
 
