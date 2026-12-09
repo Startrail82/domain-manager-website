@@ -62,7 +62,7 @@ const items = [
           {legalKeys.map((k) => <a href={path(lang, legalSlugs[k][lang])}>{legalTitles[k][lang]}</a>)}
         </div>
         <p class="small">
-          &copy; {new Date().getFullYear()} {brand.name} {ui.footer.tradeName} {company.name}, {ui.footer.enterprise} {company.enterpriseNumber}, {company.street}, {company.postalCity}, {company.country}. {ui.footer.rights}
+          &copy; {new Date().getFullYear()} {brand.name} {ui.footer.tradeName} {company.name}, {ui.footer.enterprise} {company.enterpriseNumber}, {ui.footer.vat} {company.vatNumber}, {company.street}, {company.postalCity}, {company.country}. {ui.footer.rights}
         </p>
       </div>
     </footer>
