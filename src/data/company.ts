@@ -5,7 +5,6 @@ export const company = {
   street: 'Weverstraat 100A',
   postalCity: '2531 Boechout',
   country: 'Belgie',
-  enterpriseNumber: 'BE 0756.980.971',
   vatNumber: 'BE 0756.980.971',
   email: 'domeinloket@domeinloket.be',
 };

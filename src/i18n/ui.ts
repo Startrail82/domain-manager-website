@@ -75,11 +75,10 @@ export const ui = {
       h1: 'Contact',
       lead: 'Domeinloket is een handelsnaam van Blue Light One CommV.',
       p: 'Mail ons gerust. De volledige bedrijfsgegevens staan onderaan elke pagina.',
-      enterprise: 'Ondernemingsnummer',
       vat: 'Btw-nummer',
     },
     notFound: { title: 'Pagina niet gevonden', h1: 'Pagina niet gevonden', p: 'Deze pagina bestaat niet (meer).', back: 'Terug naar de startpagina' },
-    footer: { tradeName: 'is een handelsnaam van', enterprise: 'ondernemingsnr.', vat: 'btw-nr.', rights: 'Alle rechten voorbehouden.' },
+    footer: { tradeName: 'is een handelsnaam van', vat: 'btw-nr.', rights: 'Alle rechten voorbehouden.' },
   },
   en: {
     skip: 'Skip to content',
@@ -154,11 +153,10 @@ export const ui = {
       h1: 'Contact',
       lead: 'Domeinloket is a trade name of Blue Light One CommV.',
       p: 'Feel free to email us. The full company details are at the bottom of every page.',
-      enterprise: 'Company number',
       vat: 'VAT number',
     },
     notFound: { title: 'Page not found', h1: 'Page not found', p: 'This page does not exist (anymore).', back: 'Back to the home page' },
-    footer: { tradeName: 'is a trade name of', enterprise: 'company no.', vat: 'VAT no.', rights: 'All rights reserved.' },
+    footer: { tradeName: 'is a trade name of', vat: 'VAT no.', rights: 'All rights reserved.' },
   },
 } as const;
 
