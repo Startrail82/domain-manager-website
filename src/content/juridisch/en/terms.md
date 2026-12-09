@@ -1,7 +1,5 @@
 # General terms and conditions
 
-**Draft, not yet reviewed by a lawyer.**
-
 ## 1. Who we are
 These services are provided by Blue Light One CommV, Weverstraat 100A, 2531 Boechout, Belgium, company number BE 0756.980.971 ("we"). Contact: domeinloket@domeinloket.be.
 

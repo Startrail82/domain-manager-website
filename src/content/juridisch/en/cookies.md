@@ -1,7 +1,5 @@
 # Cookie policy
 
-**Draft, not yet reviewed by a lawyer.**
-
 ## Which cookies we use
 This app uses only necessary cookies:
 - A session cookie, to keep you logged in and keep your cart.

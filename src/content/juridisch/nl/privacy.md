@@ -1,7 +1,5 @@
 # Privacyverklaring
 
-**Concept, nog niet nagekeken door een jurist.**
-
 ## 1. Wie is verantwoordelijk
 Blue Light One CommV, Weverstraat 100A, 2531 Boechout, ondernemingsnummer BE 0756.980.971, is verantwoordelijk voor de verwerking van je persoonsgegevens. Contact: domeinloket@domeinloket.be.
 
