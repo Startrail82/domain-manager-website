@@ -3,7 +3,7 @@
 **Concept, nog niet nagekeken door een jurist.**
 
 ## 1. Wie zijn wij
-Deze diensten worden aangeboden door Blue Light One CommV, Weverstraat 100A, 2531 Boechout, ondernemingsnummer BE 0756.980.971 ("wij"). Contact: [contact-e-mailadres invullen].
+Deze diensten worden aangeboden door Blue Light One CommV, Weverstraat 100A, 2531 Boechout, ondernemingsnummer BE 0756.980.971 ("wij"). Contact: domeinloket@domeinloket.be.
 
 ## 2. Wat doen wij
 Wij bieden een online dienst waarmee je domeinnamen kan zoeken, registreren en beheren. Wij handelen als tussenpersoon: de registratie zelf gebeurt via onze leverancier Realtime Register B.V. bij het register van de gekozen extensie. Voor de registratie gelden ook de bijzondere voorwaarden voor domeinregistratie en de regels van dat register.

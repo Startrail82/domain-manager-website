@@ -3,7 +3,7 @@
 **Draft, not yet reviewed by a lawyer.**
 
 ## 1. Who is responsible
-Blue Light One CommV, Weverstraat 100A, 2531 Boechout, Belgium, company number BE 0756.980.971, is responsible for processing your personal data. Contact: [fill in privacy email].
+Blue Light One CommV, Weverstraat 100A, 2531 Boechout, Belgium, company number BE 0756.980.971, is responsible for processing your personal data. Contact: domeinloket@domeinloket.be.
 
 ## 2. Which data
 - Account data: name, email address, password (encrypted), MFA data, language.
