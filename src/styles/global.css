@@ -91,3 +91,8 @@ details div { padding: 0 20px 6px; }
 .site-footer .small { font-size: .72rem; line-height: 1.5; margin: 0; max-width: 820px; }
 
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+
+/* juridische teksten */
+.legal h1 { font-size: 2rem; }
+.legal h2 { font-size: 1.2rem; margin-top: 1.8em; }
+.legal p, .legal li { max-width: 68ch; }

@@ -6,5 +6,6 @@ export const company = {
   postalCity: '2531 Boechout',
   country: 'Belgie',
   enterpriseNumber: 'BE 0756.980.971',
+  email: 'domeinloket@domeinloket.be',
 };
 export const brand = { name: 'Domeinloket', nameParts: ['Domein', 'loket'] as const };
