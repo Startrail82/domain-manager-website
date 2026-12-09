@@ -96,3 +96,6 @@ details div { padding: 0 20px 6px; }
 .legal h1 { font-size: 2rem; }
 .legal h2 { font-size: 1.2rem; margin-top: 1.8em; }
 .legal p, .legal li { max-width: 68ch; }
+
+.about-block { margin-top: 2em; }
+.about-block h2 { font-size: 1.35rem; }
