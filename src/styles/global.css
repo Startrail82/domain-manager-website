@@ -99,3 +99,7 @@ details div { padding: 0 20px 6px; }
 
 .about-block { margin-top: 2em; }
 .about-block h2 { font-size: 1.35rem; }
+
+/* knop in het blauwe blok: wit op donkergroen (genoeg contrast voor witte tekst) */
+.cta .btn-accent { background: var(--green-deep); color: #fff; }
+.cta .btn-accent:hover { background: #086b49; color: #fff; }
